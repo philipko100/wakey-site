@@ -49,7 +49,7 @@
     <tr><td>Alarms</td><td>Label, time, weekdays, sound, missions and their difficulty, retry interval, and when each was created and changed.</td></tr>
     <tr><td>Wake history</td><td>When an alarm fired, when you finished, how many times you pressed Stop, which missions you completed or swapped, and, for the exercise missions, how many reps you did and how long they took.</td></tr>
     <tr><td>Settings</td><td>Whether you finished the welcome screens, a notice about Wakey Pro, and which account last signed in on this phone.</td></tr>
-    <tr><td>A random install identifier</td><td>A random code generated once per install. It identifies this install to our server for the camera mission's daily limit; it is not tied to you, your Apple ID or your device's advertising identifier.</td></tr>
+    <tr><td>A random install identifier</td><td>A random code generated once per install. It identifies this install to our server for the camera and drawing missions' daily limit; it is not tied to you, your Apple ID or your device's advertising identifier.</td></tr>
   </table></div>
   <p>None of this leaves your iPhone while you are signed out, except what the sections on the
   camera mission, purchases and usage analytics describe.</p>
@@ -80,6 +80,20 @@
     They carry no personal information.</li>
     <li>The camera is used only during that mission and only with the camera permission you grant
     iOS. This mission is part of Wakey Pro.</li>
+  </ul>
+
+  <h2 id="drawing">The drawing mission ("Draw a picture (AI)")</h2>
+  <p>This mission asks you to draw something with your finger. When you tap Submit, the picture you
+  drew is sent to our server and on to <strong>OpenAI</strong>'s API, which answers whether it shows
+  what the mission asked for. Nothing is sent while you draw: only the finished drawing, each time
+  you tap Submit.</p>
+  <ul>
+    <li>Drawings are <strong>not stored</strong> and not logged by Wakey; each is used only to make
+    the decision and then discarded. OpenAI handles them under its
+    <a href="https://openai.com/policies/api-data-usage-policies">API data usage policy</a>.</li>
+    <li>The random install identifier and the per-day counter that limit the camera mission's
+    checks limit these too. They carry no personal information.</li>
+    <li>The mission does not use the camera. It is part of Wakey Pro.</li>
   </ul>
 
   <h2>The exercise missions ("Squats (camera)", "Jumping jacks (camera)", "Push-ups (camera)" and "Dance (camera)")</h2>
@@ -121,8 +135,8 @@
     discard it and not to derive a location from it, so analytics holds no location data.</li>
   </ul>
   <h3>What analytics never records</h3>
-  <p>Alarm labels, alarm times, your name, your email address, camera frames, anything you type in a
-  mission. Analytics sees that a wake was completed, never what the alarm was called or when it
+  <p>Alarm labels, alarm times, your name, your email address, camera frames, your drawings, anything
+  you type in a mission. Analytics sees that a wake was completed, never what the alarm was called or when it
   rang.</p>
   <h3>Alarm sounds in use</h3>
   <p>To learn which alarm sounds people actually wake up to, the App also tells our own database, on
@@ -152,7 +166,7 @@
     <tr><th>Purpose</th><th>Legal basis</th></tr>
     <tr><td>Running alarms and missions on your iPhone</td><td>Not processed by us — it stays on your device</td></tr>
     <tr><td>Creating and running your account, and syncing your alarms between your iPhones</td><td>Performance of a contract</td></tr>
-    <tr><td>Checking a camera frame during the mission you chose</td><td>Performance of a contract</td></tr>
+    <tr><td>Checking a camera frame, or a drawing you submit, during the mission you chose</td><td>Performance of a contract</td></tr>
     <tr><td>Selling and honouring Wakey Pro</td><td>Performance of a contract</td></tr>
     <tr><td>Measuring how the App is used so it can be improved</td><td>Legitimate interests (you can object — see <a href="#analytics">Usage analytics</a>)</td></tr>
     <tr><td>Keeping the service secure and diagnosing faults</td><td>Legitimate interests</td></tr>
@@ -166,7 +180,7 @@
     <tr><td>RevenueCat</td><td>The purchase receipt and the app user identifier, to tell the app whether Pro is active</td></tr>
     <tr><td>Superwall</td><td>The app user identifier and device information, to show the Wakey Pro screen</td></tr>
     <tr><td>Supabase</td><td>Hosting, authentication and the database for accounts, alarms, wake history and the alarm-sound records</td></tr>
-    <tr><td>OpenAI</td><td>Camera frames during the "Hunt an object (AI)" mission, for the decision only</td></tr>
+    <tr><td>OpenAI</td><td>Camera frames during the "Hunt an object (AI)" mission, and the drawing you submit in the "Draw a picture (AI)" mission, for the decision only</td></tr>
     <tr><td>PostHog</td><td>The usage events listed under Usage analytics</td></tr>
   </table></div>
   <p>Nobody else. We do not sell personal information, share it with data brokers, or allow anyone to
@@ -183,6 +197,7 @@
     is then removed immediately; copies in our hosting provider's backups age out on its backup
     schedule (currently days, never more than a few weeks).</li>
     <li>Camera frames: not kept at all.</li>
+    <li>Drawings from the drawing mission: not kept at all.</li>
     <li>Daily check counters: counts tied to the random install identifier, with no personal
     information.</li>
     <li>Purchase records: as long as Apple and RevenueCat need them to honour your subscription.</li>
@@ -233,6 +248,9 @@
   <h2>Changes to this policy</h2>
   <p>When this policy changes, the date at the top changes. A material change is noted here and in
   the App's release notes.</p>
+  <p>30 November 2026: a new mission, "Draw a picture (AI)", sends the drawing you submit to our
+  server and to OpenAI for a yes-or-no answer; it is not stored (see
+  <a href="#drawing">The drawing mission</a>).</p>
   <p>19 November 2026: the App now records which alarm sounds are in use, under a random identifier
   not tied to your account (see <a href="#analytics">Usage analytics</a>).</p>
   <p>16 October 2026: the account record now keeps more of what Apple or Google send at sign-in
