@@ -19,8 +19,10 @@
 
   <p class="lede">This policy explains what the Wakey app keeps on your iPhone, what leaves it and
   why, who it is shared with, and how to delete all of it. Three things shape everything below:
-  <strong>we never sell, license or share your personal information for anyone else's
-  purposes</strong>, <strong>there is no advertising and no cross-app tracking</strong>, and the
+  <strong>we never sell your personal information</strong>, <strong>Wakey shows no ads, and it
+  measures its own advertising only as set out under <a href="#advertising">Advertising
+  measurement</a> — matching you to an advertisement individually only if you allow tracking when
+  your iPhone asks</strong>, and the
   app measures how it is used through a short list of events that never include your alarm labels
   or times, your name or your email — <a href="#analytics">Usage analytics</a> says exactly what
   that involves.</p>
@@ -113,7 +115,8 @@
   when you are signed in), the receipt, and device information such as model, operating system and
   locale. <strong>Superwall</strong> shows the Wakey Pro screen and receives the same app user
   identifier and device information to decide which screen to show. Apple's own terms apply to the
-  purchase itself.</p>
+  purchase itself. RevenueCat also reports renewals to Meta and Singular as set out under
+  <a href="#advertising">Advertising measurement</a>.</p>
 
   <h2 id="analytics">Usage analytics</h2>
   <p>To see which parts of Wakey work and which do not, the App records what people do in it,
@@ -149,16 +152,53 @@
   delete them. If a record cannot be sent, the App keeps the latest few on your iPhone and sends them
   later; it never waits for them.</p>
 
+  <h2 id="advertising">Advertising measurement</h2>
+  <p>Wakey is advertised in other apps and on websites, and we want to know which of those
+  advertisements bring people who go on to use it. For that the App contains software from two
+  companies: <strong>Meta Platforms</strong> (advertising on Facebook and Instagram) and
+  <strong>Singular Labs</strong> (a measurement provider that reports on our advertising with other
+  networks, such as TikTok). This section applies only if you installed Wakey on version 1.1.1 or
+  later. If you were already using Wakey before that version, none of it happens on your iPhone.</p>
+  <h3>When it starts, and the question you are asked</h3>
+  <p>Nothing is sent to either company until you have set up your first alarm. The App then shows a
+  short screen, and your iPhone asks whether to allow Wakey to track your activity across other
+  companies' apps and websites. Wakey works exactly the same whichever you choose. If your iPhone
+  is set not to let apps ask (Settings → Privacy &amp; Security → Tracking), or tracking is
+  restricted on your device, you are not asked and the App behaves as if you had declined.</p>
+  <h3>What is sent</h3>
+  <ul>
+    <li>That the App was installed and set up, and each time it is opened.</li>
+    <li>That you bought Wakey Pro, which plan and at what price: once from the App for your first
+    purchase, and afterwards from RevenueCat when the subscription renews or is refunded.</li>
+    <li>With these: an identifier each company's software creates in the App, the identifier Apple
+    gives all of one developer's apps on your iPhone, basic device details (model, iOS version,
+    language) and your IP address, which every internet connection reveals.</li>
+    <li><strong>Only if you chose Allow:</strong> your iPhone's advertising identifier, which lets
+    Meta and the advertising networks that work with Singular match your install and your purchase
+    to the advertisement you saw.</li>
+  </ul>
+  <p>Never sent to either company: your name, email address or account, your alarms, their labels
+  or times, which missions you do, camera frames or drawings.</p>
+  <h3>If you decline</h3>
+  <p>Your advertising identifier is never read or sent, Singular is instructed not to share what it
+  receives with other companies, and RevenueCat sends Meta nothing about you. The install and the
+  purchase are still reported without that identifier, so that they can be counted in totals — for
+  example through Apple's own advertising reports, which never identify you.</p>
+  <h3>Changing your mind</h3>
+  <p>Settings → Privacy &amp; Security → Tracking → Wakey, at any time. The App reads the setting
+  each time it starts.</p>
+
   <h2>Server logs</h2>
   <p>Our hosting provider, Supabase, records standard server logs — IP address, timestamps and the
   request made — as a normal part of running a service and for security. We do not use them to
   profile you.</p>
 
   <h2>What we do not collect</h2>
-  <p>We do not collect your location, contacts, photos library, health data, calendar or advertising
-  identifier. We show no ads, build no advertising profiles and do not track you across other apps or
-  websites. This website sets no cookies and has no tracking pixels, which is why you were not asked
-  to consent to any.</p>
+  <p>We do not collect your location, contacts, photos library, health data or calendar. Your
+  iPhone's advertising identifier is used only if you allow tracking, as set out under
+  <a href="#advertising">Advertising measurement</a>. Wakey shows no ads and builds no advertising
+  profile of you. This website sets no cookies and has no tracking pixels, which is why you were not
+  asked to consent to any.</p>
 
   <h2>Why we process it, and on what legal basis</h2>
   <p>The legal-basis column applies where the GDPR or the UK Data Protection Act governs your data.</p>
@@ -169,6 +209,8 @@
     <tr><td>Checking a camera frame, or a drawing you submit, during the mission you chose</td><td>Performance of a contract</td></tr>
     <tr><td>Selling and honouring Wakey Pro</td><td>Performance of a contract</td></tr>
     <tr><td>Measuring how the App is used so it can be improved</td><td>Legitimate interests (you can object — see <a href="#analytics">Usage analytics</a>)</td></tr>
+    <tr><td>Matching your install and purchase to an advertisement, using your advertising identifier</td><td>Consent — the question your iPhone asks; you can withdraw it at any time in Settings (see <a href="#advertising">Advertising measurement</a>)</td></tr>
+    <tr><td>Counting the installs and purchases our advertising brings, without that identifier</td><td>Legitimate interests (knowing whether our advertising works)</td></tr>
     <tr><td>Keeping the service secure and diagnosing faults</td><td>Legitimate interests</td></tr>
     <tr><td>Replying when you contact us</td><td>Legitimate interests</td></tr>
   </table></div>
@@ -182,13 +224,15 @@
     <tr><td>Supabase</td><td>Hosting, authentication and the database for accounts, alarms, wake history and the alarm-sound records</td></tr>
     <tr><td>OpenAI</td><td>Camera frames during the "Hunt an object (AI)" mission, and the drawing you submit in the "Draw a picture (AI)" mission, for the decision only</td></tr>
     <tr><td>PostHog</td><td>The usage events listed under Usage analytics</td></tr>
+    <tr><td>Meta Platforms</td><td>What is listed under Advertising measurement, to measure our advertising on Facebook and Instagram</td></tr>
+    <tr><td>Singular Labs</td><td>What is listed under Advertising measurement, to measure our advertising with other networks</td></tr>
   </table></div>
   <p>Nobody else. We do not sell personal information, share it with data brokers, or allow anyone to
   train artificial-intelligence models on it.</p>
 
   <h2>Where your information is held, and international transfers</h2>
-  <p>Supabase hosts our data in the United States (Oregon). RevenueCat, Superwall, OpenAI and PostHog
-  also process data in the United States. If you are in the EU or the UK, these transfers rely on
+  <p>Supabase hosts our data in the United States (Oregon). RevenueCat, Superwall, OpenAI, PostHog,
+  Meta and Singular also process data in the United States. If you are in the EU or the UK, these transfers rely on
   the providers' standard contractual clauses.</p>
 
   <h2>How long we keep it</h2>
@@ -204,6 +248,8 @@
     <li>Usage events: for as long as PostHog retains them under our plan. Deleting your account
     removes the link between you and the identifier they were grouped under; events already sent
     stay in PostHog pseudonymously unless you ask us to delete that person record too.</li>
+    <li>Advertising measurement: Meta and Singular keep what they receive under their own retention
+    rules. We see their reports, not a copy tied to you.</li>
     <li>Alarm-sound records: kept while they help us choose the App's sounds. They are not tied to
     your account, so deleting the account does not affect them.</li>
     <li>Server logs: for as long as our hosting provider retains them under our plan (days to a few
@@ -241,13 +287,19 @@
   us for the analytics person record.</p>
   <h3>United States</h3>
   <p>Under the CCPA/CPRA, the VCDPA and similar state laws you can know what we collect, delete it,
-  correct it, and opt out of sale or sharing — we do not sell or share personal information for
-  advertising. We will not discriminate against you for exercising these rights.</p>
+  correct it, and opt out of sale or sharing. We do not sell personal information. If you allow
+  tracking, your advertising identifier is used to measure our advertising, which some state laws
+  call "sharing"; you can opt out at any time by turning tracking off for Wakey in Settings →
+  Privacy &amp; Security → Tracking. We will not discriminate against you for exercising these
+  rights.</p>
   <p>To exercise any of these rights, delete your account in the App or contact us.</p>
 
   <h2>Changes to this policy</h2>
   <p>When this policy changes, the date at the top changes. A material change is noted here and in
   the App's release notes.</p>
+  <p>2 December 2026: Wakey now measures its own advertising with software from Meta and Singular,
+  for people who install it on version 1.1.1 or later; your iPhone asks before your advertising
+  identifier is used (see <a href="#advertising">Advertising measurement</a>).</p>
   <p>30 November 2026: a new mission, "Draw a picture (AI)", sends the drawing you submit to our
   server and to OpenAI for a yes-or-no answer; it is not stored (see
   <a href="#drawing">The drawing mission</a>).</p>
