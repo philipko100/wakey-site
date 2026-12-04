@@ -112,8 +112,9 @@
   <p>Wakey Pro is sold through the App Store and billed to your Apple ID. We never see your payment
   details. <strong>RevenueCat</strong> processes the purchase receipt so the app knows whether Pro is
   active; it holds an app user identifier (random while you are signed out, your account identifier
-  when you are signed in), the receipt, and device information such as model, operating system and
-  locale. <strong>Superwall</strong> shows the Wakey Pro screen and receives the same app user
+  when you are signed in), the receipt, device information such as model, operating system and
+  locale, and — only if you are signed in and chose Allow under
+  <a href="#advertising">Advertising measurement</a> — your account's email address. <strong>Superwall</strong> shows the Wakey Pro screen and receives the same app user
   identifier and device information to decide which screen to show. Apple's own terms apply to the
   purchase itself. RevenueCat also reports renewals to Meta and Singular as set out under
   <a href="#advertising">Advertising measurement</a>.</p>
@@ -177,11 +178,17 @@
     <li><strong>Only if you chose Allow:</strong> your iPhone's advertising identifier, which lets
     Meta and the advertising networks that work with Singular match your install and your purchase
     to the advertisement you saw.</li>
+    <li><strong>Only if you chose Allow and are signed in to a Wakey account:</strong> your
+    account's email address. RevenueCat scrambles (hashes) it and passes it to Meta with your
+    subscription's renewals, so that Meta can match them to an account. An address created by
+    Apple's Hide My Email is never passed, and the address is removed from RevenueCat again when
+    you sign out, delete your account or turn tracking off.</li>
   </ul>
-  <p>Never sent to either company: your name, email address or account, your alarms, their labels
-  or times, which missions you do, camera frames or drawings.</p>
+  <p>Never sent to either company: your name or account, your alarms, their labels or times, which
+  missions you do, camera frames or drawings. Your email address is never sent to Singular.</p>
   <h3>If you decline</h3>
-  <p>Your advertising identifier is never read or sent. The install and the purchase are still
+  <p>Your advertising identifier is never read or sent, and your email address is not passed on.
+  The install and the purchase are still
   reported without it — to Meta and to Singular, which passes them on to the advertising networks
   we use, such as TikTok — so that they can be counted. RevenueCat sends Meta nothing about you.</p>
   <h3>Changing your mind</h3>
@@ -209,7 +216,7 @@
     <tr><td>Checking a camera frame, or a drawing you submit, during the mission you chose</td><td>Performance of a contract</td></tr>
     <tr><td>Selling and honouring Wakey Pro</td><td>Performance of a contract</td></tr>
     <tr><td>Measuring how the App is used so it can be improved</td><td>Legitimate interests (you can object — see <a href="#analytics">Usage analytics</a>)</td></tr>
-    <tr><td>Matching your install and purchase to an advertisement, using your advertising identifier</td><td>Consent — the question your iPhone asks; you can withdraw it at any time in Settings (see <a href="#advertising">Advertising measurement</a>)</td></tr>
+    <tr><td>Matching your install and purchase to an advertisement, using your advertising identifier and, if you are signed in, your email address</td><td>Consent — the question your iPhone asks; you can withdraw it at any time in Settings (see <a href="#advertising">Advertising measurement</a>)</td></tr>
     <tr><td>Counting the installs and purchases our advertising brings, without that identifier</td><td>Legitimate interests (knowing whether our advertising works)</td></tr>
     <tr><td>Keeping the service secure and diagnosing faults</td><td>Legitimate interests</td></tr>
     <tr><td>Replying when you contact us</td><td>Legitimate interests</td></tr>
@@ -219,7 +226,7 @@
   <div class="scroll"><table class="table">
     <tr><th>Recipient</th><th>What and why</th></tr>
     <tr><td>Apple</td><td>Your purchase of Wakey Pro, under Apple's terms</td></tr>
-    <tr><td>RevenueCat</td><td>The purchase receipt and the app user identifier, to tell the app whether Pro is active</td></tr>
+    <tr><td>RevenueCat</td><td>The purchase receipt and the app user identifier, to tell the app whether Pro is active; your email address only in the case set out under Advertising measurement</td></tr>
     <tr><td>Superwall</td><td>The app user identifier and device information, to show the Wakey Pro screen</td></tr>
     <tr><td>Supabase</td><td>Hosting, authentication and the database for accounts, alarms, wake history and the alarm-sound records</td></tr>
     <tr><td>OpenAI</td><td>Camera frames during the "Hunt an object (AI)" mission, and the drawing you submit in the "Draw a picture (AI)" mission, for the decision only</td></tr>
@@ -288,8 +295,8 @@
   <h3>United States</h3>
   <p>Under the CCPA/CPRA, the VCDPA and similar state laws you can know what we collect, delete it,
   correct it, and opt out of sale or sharing. We do not sell personal information. If you allow
-  tracking, your advertising identifier is used to measure our advertising, which some state laws
-  call "sharing"; you can opt out at any time by turning tracking off for Wakey in Settings →
+  tracking, your advertising identifier and, if you are signed in, your email address in hashed
+  form are used to measure our advertising, which some state laws call "sharing"; you can opt out at any time by turning tracking off for Wakey in Settings →
   Privacy &amp; Security → Tracking. We will not discriminate against you for exercising these
   rights.</p>
   <p>To exercise any of these rights, delete your account in the App or contact us.</p>
@@ -298,8 +305,9 @@
   <p>When this policy changes, the date at the top changes. A material change is noted here and in
   the App's release notes.</p>
   <p>3 December 2026: if you decline tracking, the install and the purchase are still passed on,
-  without your advertising identifier, to the advertising networks we use (see
-  <a href="#advertising">Advertising measurement</a>).</p>
+  without your advertising identifier, to the advertising networks we use; and if you allow
+  tracking while signed in to a Wakey account, your email address is passed to Meta in hashed
+  form (see <a href="#advertising">Advertising measurement</a>).</p>
   <p>2 December 2026: Wakey now measures its own advertising with software from Meta and Singular,
   for people who install it on version 1.1.1 or later; your iPhone asks before your advertising
   identifier is used (see <a href="#advertising">Advertising measurement</a>).</p>
